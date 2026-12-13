@@ -5,7 +5,11 @@
 <h3 align="center">Nakhoda ناخدا</h3>
 
 <p align="center">
-A horizontal autoscaler for Kubernetes that adds replicas on the request rate and removes them on utilization.
+A Kubernetes autoscaler that adds replicas based on the fastest signal available and removes
+them based on the work on its pods. Nakhoda unifies the two signals and bounds each one. A capacity
+model of the service turns the growth in requests into replicas, and an optional forecast adds
+replicas ahead of bursts that recur. With a wrong capacity model or a lost request rate, Nakhoda
+keeps scaling on utilization and stays reliable.
 </p>
 
 <p align="center">
